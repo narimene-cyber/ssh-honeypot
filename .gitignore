@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+
+# SSH host key -- never commit real key material
+keys/
+
+# Log output -- generated at runtime, not source code
+honeypot_events.log
+paramiko_debug.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS clutter
+.DS_Store
